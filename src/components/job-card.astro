@@ -2,7 +2,8 @@
 import Link from '@/components/link.astro'
 import { BASE_URL } from '@/shared/consts'
 import Image from '@/components/image.astro'
-import { getLocationIcon, getRelativeDate } from '@/shared/utils'
+import { getLocationIcon } from '@/shared/utils'
+import RelativeDate from '@/components/relative-date.svelte'
 import type { Job } from '@/services/types'
 
 interface Props {
@@ -56,8 +57,6 @@ const { job } = Astro.props
         </div>
       </div>
     </div>
-    <div class="hidden sm:block sm:font-poppins sm:text-sm sm:font-light">
-      <span>{getRelativeDate(job.publicationDate)}</span>
-    </div>
+    <RelativeDate client:idle publicationDate={job.publicationDate} />
   </Link>
 </article>
