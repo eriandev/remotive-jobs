@@ -9,6 +9,7 @@ export default defineConfig({
   build: { assets: 'assets' },
   image: {
     domains: ['remotive.com'],
+    dangerouslyProcessSVG: true,
     remotePatterns: [{ protocol: 'https:' }],
   },
   vite: {
