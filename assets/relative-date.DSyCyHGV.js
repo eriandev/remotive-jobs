@@ -1,0 +1,1 @@
+import{a as m}from"./utils.DPHRxObc.js";import{ab as l,g as n,X as d,Z as f,w as v,l as s,$ as i,a4 as c}from"./render.BpactN0t.js";var u=v('<div class="hidden sm:block sm:font-poppins sm:text-sm sm:font-light"><span> </span></div>');function _(o,t){f(t,!0);var a=u(),e=s(a),p=s(e,!0);i(e),i(a),l(r=>c(p,r),[()=>m(t.publicationDate)]),n(o,a),d()}export{_ as default};
