@@ -14,32 +14,32 @@
     "check": "astro check --tsconfig tsconfig.json"
   },
   "engines": {
-    "node": ">=22",
-    "pnpm": ">=8"
+    "node": ">=24",
+    "pnpm": ">=11"
   },
   "dependencies": {
-    "astro": "6.3.5"
+    "astro": "7.4.13"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.9",
-    "@astrojs/svelte": "8.1.1",
-    "@eslint/config-helpers": "0.6.0",
-    "@tailwindcss/vite": "4.3.0",
-    "@types/node": "25.9.0",
-    "@typescript-eslint/eslint-plugin": "8.59.4",
-    "@typescript-eslint/parser": "8.59.4",
-    "eslint": "10.4.0",
-    "eslint-config-love": "154.0.0",
-    "eslint-plugin-astro": "1.7.0",
-    "eslint-plugin-svelte": "3.17.1",
-    "prettier": "3.8.3",
-    "prettier-plugin-astro": "0.14.1",
-    "prettier-plugin-svelte": "3.5.2",
-    "prettier-plugin-tailwindcss": "0.8.0",
-    "sharp": "0.34.5",
-    "svelte": "5.55.8",
-    "tailwindcss": "4.3.0",
+    "@astrojs/check": "0.9.12",
+    "@astrojs/svelte": "9.1.6",
+    "@eslint/config-helpers": "0.7.0",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.11",
+    "@typescript-eslint/eslint-plugin": "8.74.0",
+    "@typescript-eslint/parser": "8.74.0",
+    "eslint": "10.15.0",
+    "eslint-config-love": "158.0.0",
+    "eslint-plugin-astro": "3.2.2",
+    "eslint-plugin-svelte": "3.24.1",
+    "prettier": "3.10.1",
+    "prettier-plugin-astro": "1.1.2",
+    "prettier-plugin-svelte": "4.2.0",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "sharp": "0.35.5",
+    "svelte": "5.59.2",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.59.4"
+    "typescript-eslint": "8.74.0"
   }
 }
