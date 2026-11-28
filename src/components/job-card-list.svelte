@@ -10,6 +10,7 @@
   }
 
   let page = $state(2)
+  let totalPages = $state(1)
   let loading = $state(false)
   let isLastPage = $state(false)
   let jobList = $state<Job[]>([])
@@ -22,6 +23,7 @@
     loading = true
     const response = await getJobListByPage(page)
     jobList = [...jobList, ...response.results]
+    totalPages = response.totalPages
 
     if (response.next) page = page + 1
     else isLastPage = true
@@ -36,6 +38,6 @@
   {/each}
 </main>
 
-{#if !isLastPage}
+{#if totalPages > 1 && !isLastPage}
   <MoreJobs {loading} action={updateJobList} />
 {/if}
