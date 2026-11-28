@@ -18,7 +18,9 @@ const { results } = await getJobListByPage()
     <Container unlimited as="section" class="pb-20">
       <JobCardList client:load>
         <>
-          {results.map((job) => <JobCard {job} />)}
+          {results.map((job) => (
+            <JobCard {job} />
+          ))}
         </>
       </JobCardList>
     </Container>

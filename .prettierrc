@@ -3,7 +3,8 @@
   "printWidth": 120,
   "singleQuote": true,
   "trailingComma": "all",
-  "plugins": ["prettier-plugin-astro", "prettier-plugin-tailwindcss", "prettier-plugin-svelte"],
+  "tailwindStylesheet": "./src/app.css",
+  "plugins": ["prettier-plugin-astro", "prettier-plugin-svelte", "prettier-plugin-tailwindcss"],
   "overrides": [
     {
       "files": "*.svelte",
@@ -11,6 +12,5 @@
         "parser": "svelte"
       }
     }
-  ],
-  "tailwindStylesheet": "./src/app.css"
+  ]
 }
