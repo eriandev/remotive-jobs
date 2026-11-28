@@ -1,0 +1,1 @@
+import{n as e}from"./utils.CjRdhcln.js";import{O as t,T as n,_ as r,c as i,d as a,m as o,u as s,w as c,x as l}from"./client.CR9htm0L.js";var u=a(`<div class="hidden sm:block sm:font-poppins sm:text-sm sm:font-light"><span> </span></div>`);function d(a,d){n(d,!0);var f=u(),p=o(f),m=r(p,!0);t(f),l(e=>i(m,e),[()=>e(d.publicationDate)]),s(a,f),c()}export{d as default};
