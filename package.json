@@ -18,28 +18,28 @@
     "pnpm": ">=11"
   },
   "dependencies": {
-    "astro": "7.4.13"
+    "astro": "7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/svelte": "9.1.6",
+    "@astrojs/svelte": "9.1.7",
     "@eslint/config-helpers": "0.7.0",
     "@tailwindcss/vite": "4.3.5",
-    "@types/node": "26.6.11",
-    "@typescript-eslint/eslint-plugin": "8.74.0",
-    "@typescript-eslint/parser": "8.74.0",
-    "eslint": "10.15.0",
+    "@types/node": "26.6.12",
+    "@typescript-eslint/eslint-plugin": "8.77.0",
+    "@typescript-eslint/parser": "8.77.0",
+    "eslint": "10.17.0",
     "eslint-config-love": "158.0.0",
-    "eslint-plugin-astro": "3.2.2",
+    "eslint-plugin-astro": "3.2.3",
     "eslint-plugin-svelte": "3.24.1",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2",
     "prettier-plugin-svelte": "4.2.0",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "sharp": "0.35.5",
-    "svelte": "5.59.2",
+    "sharp": "0.35.6",
+    "svelte": "5.63.0",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.77.0"
   }
 }
