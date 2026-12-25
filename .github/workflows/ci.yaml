@@ -21,6 +21,7 @@ jobs:
           cache: true
           version: 12
           install: false
+          runtime: node@24.24.0
 
       - name: Install dependencies ⚙️
         run: pnpm install --frozen-lockfile
@@ -43,6 +44,7 @@ jobs:
           cache: true
           version: 12
           install: false
+          runtime: node@24.24.0
 
       - name: Install and Build 🔧
         run: |
